@@ -1,0 +1,14 @@
+{
+  "name": "ice-cream-shop",
+  "version": "1.0.0",
+  "description": "Демонстрация на Singleton, Factory и Decorator паттерни",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/main.js",
+    "dev": "ts-node main.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
