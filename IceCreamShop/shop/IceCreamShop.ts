@@ -31,10 +31,10 @@ export class IceCreamShop {
   }
 
   serve(iceCream: IceCream): void {
-    console.log("═".repeat(45));
+    console.log("+".repeat(45));
     console.log(`Магазин: ${this.name}`);
     console.log(`Поръчка: ${iceCream.getDescription()}`);
     console.log(`Цена: ${iceCream.getPrice().toFixed(2)} лв.`);
-    console.log("═".repeat(45));
+    console.log("+".repeat(45));
   }
 }
