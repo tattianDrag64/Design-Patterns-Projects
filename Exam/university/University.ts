@@ -12,7 +12,7 @@ export class University {
   private readonly name = "Пловдивски университет „Паисий Хилендарски“";
   private entries: ExamEntry[] = [];
 
-  private constructor() {}
+  private constructor() { }
 
   static getInstance(): University {
     if (!University.instance) {
@@ -26,7 +26,7 @@ export class University {
       base: student,
       powered: powered ?? student,
     });
-    console.log(`📋 Регистриран: ${(powered ?? student).getDescription()}`);
+    console.log(`Регистриран: ${(powered ?? student).getDescription()}`);
   }
 
   conductExam(): void {
